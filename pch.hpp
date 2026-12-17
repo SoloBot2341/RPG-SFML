@@ -1,0 +1,20 @@
+#ifndef PCH_HPP
+#define PCH_HPP
+#include <iostream> 
+#include <vector>
+#include <SFML/Graphics.hpp>
+#include <string>
+#include <memory>
+#include <algorithm>
+#include <unordered_map>
+#include <sstream>
+#include <utility>
+#include <functional>
+#include <fstream>
+#include <array>
+#include "lua.hpp"
+#include "lualib.h"
+#include "lauxlib.h"
+#include <cmath>
+#include "random"
+#endif

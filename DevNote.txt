@@ -1,0 +1,8 @@
+Priority List
+1. Add attacks for the Player
+2. Figure out how to add items to the inventory
+3. Finish the present box logic
+4. Make a map editor
+Note: Draw weapons, skills animations etc....
+
+Aug/15/2025
